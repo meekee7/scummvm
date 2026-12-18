@@ -12,12 +12,8 @@
 #ifndef __ICEINDEXEDTRIANGLE_H__
 #define __ICEINDEXEDTRIANGLE_H__
 
-	// Forward declarations
-#ifdef _MSC_VER
-	enum CubeIndex;
-#else
-	typedef int CubeIndex;
-#endif
+// Forward declarations
+typedef int CubeIndex;
 
 	// An indexed triangle class.
 	class ICEMATHS_API IndexedTriangle
